@@ -1,0 +1,28 @@
+train (182625, 3)  val (22655, 3)  test (22866, 3)
+number of parameters: 11897
+step     0/20000  loss 3.3266
+step  2000/20000  loss 2.5736
+step  4000/20000  loss 2.1861
+step  6000/20000  loss 2.0238
+step  8000/20000  loss 2.4437
+step 10000/20000  loss 2.1889
+step 12000/20000  loss 2.1158
+step 14000/20000  loss 2.0778
+step 16000/20000  loss 2.0591
+step 18000/20000  loss 2.0350
+
+train loss 2.1342
+val   loss 2.1587
+test  loss 2.1601
+
+samples from the MLP model:
+   carlah
+   amille
+   khi
+   mili
+   taty
+   sacarsie
+   mahnen
+   amerync
+   kaqui
+   nellara

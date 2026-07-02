@@ -1,0 +1,15 @@
+number of parameters: 16424
+step     0/20000  loss 3.3395
+step  2000/20000  loss 2.4887
+step  4000/20000  loss 2.1973
+step  6000/20000  loss 2.1819
+step  8000/20000  loss 2.4731
+step 10000/20000  loss 2.1306
+step 12000/20000  loss 2.1337
+step 14000/20000  loss 2.2025
+step 16000/20000  loss 2.2244
+step 18000/20000  loss 2.0624
+
+train loss 2.1604
+val   loss 2.1770
+test  loss 2.1759

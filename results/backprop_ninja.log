@@ -1,0 +1,28 @@
+logprobs        | exact: True  | approximate: True  | maxdiff: 0.000e+00
+probs           | exact: True  | approximate: True  | maxdiff: 0.000e+00
+counts_sum_inv  | exact: True  | approximate: True  | maxdiff: 0.000e+00
+counts_sum      | exact: True  | approximate: True  | maxdiff: 0.000e+00
+counts          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+norm_logits     | exact: True  | approximate: True  | maxdiff: 0.000e+00
+logit_maxes     | exact: True  | approximate: True  | maxdiff: 0.000e+00
+logits          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+h               | exact: True  | approximate: True  | maxdiff: 0.000e+00
+W2              | exact: True  | approximate: True  | maxdiff: 0.000e+00
+b2              | exact: True  | approximate: True  | maxdiff: 0.000e+00
+hpreact         | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bngain          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bnbias          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bnraw           | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bnvar_inv       | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bnvar           | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bndiff2         | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bndiff          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+bnmeani         | exact: True  | approximate: True  | maxdiff: 0.000e+00
+hprebn          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+embcat          | exact: True  | approximate: True  | maxdiff: 0.000e+00
+W1              | exact: True  | approximate: True  | maxdiff: 0.000e+00
+b1              | exact: True  | approximate: True  | maxdiff: 0.000e+00
+emb             | exact: True  | approximate: True  | maxdiff: 0.000e+00
+C               | exact: True  | approximate: True  | maxdiff: 0.000e+00
+
+ALL MANUAL GRADIENTS MATCH PYTORCH: True
