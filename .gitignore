@@ -1,0 +1,22 @@
+# virtual envs
+.venv*/
+venv/
+env/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# downloaded datasets (fetch via scripts/get_data.py)
+data/
+
+# large model checkpoints (regenerate via training scripts)
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db

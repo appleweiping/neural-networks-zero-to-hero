@@ -1,0 +1,6 @@
+# Core deps actually imported by this repo (CPU-only is fine).
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.6
+regex>=2023.0
+pytest>=7.0
